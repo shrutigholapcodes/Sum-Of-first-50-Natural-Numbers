@@ -2,9 +2,10 @@
 
 A simple basic Java program that prints the sum of first 50 natural numbers 
 ## What i learnt
--The beginner concept of while loops
+
 - Post increment
 - Conditional statements
+- The basic concept of while loops
 
 ## Author
 Shruti Gholap
